@@ -1,4 +1,4 @@
-# Mobile Application Development - Assignment 1
+# Mobile Application Development - Assignment 1 & 2
 
 ## **Name:** Muhammad Junaid
 
